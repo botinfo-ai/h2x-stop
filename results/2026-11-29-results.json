@@ -1,0 +1,105 @@
+{
+ "lowest_foot_at_keyframe_m": 0.0126,
+ "mass_kg": 67.604,
+ "rows": {
+  "0.5mm/fixstand_hold": {
+   "first_nonfoot_touch_s": 1.615,
+   "head_speed_at_touch": 6.64,
+   "head_speed_max": 7.04,
+   "head_under_0p5_s": 1.565,
+   "head_z_min_m": 0.084,
+   "head_z_start_m": 1.605,
+   "pelvis_z_end": 0.118,
+   "shape": "left_wrist_yaw_collision",
+   "upright_end": false
+  },
+  "0.5mm/passive_kd3": {
+   "first_nonfoot_touch_s": 0.8,
+   "head_speed_at_touch": 3.92,
+   "head_speed_max": 5.85,
+   "head_under_0p5_s": 0.635,
+   "head_z_min_m": 0.052,
+   "head_z_start_m": 1.605,
+   "pelvis_z_end": 0.097,
+   "shape": "torso2_collision",
+   "upright_end": false
+  },
+  "0.5mm/power_cut": {
+   "first_nonfoot_touch_s": 1.295,
+   "head_speed_at_touch": 4.47,
+   "head_speed_max": 4.47,
+   "head_under_0p5_s": 1.13,
+   "head_z_min_m": 0.09,
+   "head_z_start_m": 1.605,
+   "pelvis_z_end": 0.289,
+   "shape": "torso2_collision",
+   "upright_end": false
+  },
+  "2mm/fixstand_hold": {
+   "first_nonfoot_touch_s": 1.62,
+   "head_speed_at_touch": 6.62,
+   "head_speed_max": 7.0,
+   "head_under_0p5_s": 1.565,
+   "head_z_min_m": 0.08,
+   "head_z_start_m": 1.607,
+   "pelvis_z_end": 0.118,
+   "shape": "left_wrist_yaw_collision",
+   "upright_end": false
+  },
+  "2mm/passive_kd3": {
+   "first_nonfoot_touch_s": 0.8,
+   "head_speed_at_touch": 3.9,
+   "head_speed_max": 5.85,
+   "head_under_0p5_s": 0.64,
+   "head_z_min_m": 0.053,
+   "head_z_start_m": 1.607,
+   "pelvis_z_end": 0.095,
+   "shape": "torso2_collision",
+   "upright_end": false
+  },
+  "2mm/power_cut": {
+   "first_nonfoot_touch_s": 1.21,
+   "head_speed_at_touch": 2.49,
+   "head_speed_max": 4.41,
+   "head_under_0p5_s": 1.255,
+   "head_z_min_m": 0.095,
+   "head_z_start_m": 1.607,
+   "pelvis_z_end": 0.29,
+   "shape": "right_wrist_yaw_collision",
+   "upright_end": false
+  },
+  "5mm/fixstand_hold": {
+   "first_nonfoot_touch_s": 1.6,
+   "head_speed_at_touch": 6.6,
+   "head_speed_max": 6.99,
+   "head_under_0p5_s": 1.545,
+   "head_z_min_m": 0.086,
+   "head_z_start_m": 1.61,
+   "pelvis_z_end": 0.118,
+   "shape": "left_wrist_yaw_collision",
+   "upright_end": false
+  },
+  "5mm/passive_kd3": {
+   "first_nonfoot_touch_s": 0.815,
+   "head_speed_at_touch": 3.96,
+   "head_speed_max": 5.87,
+   "head_under_0p5_s": 0.635,
+   "head_z_min_m": 0.057,
+   "head_z_start_m": 1.61,
+   "pelvis_z_end": 0.097,
+   "shape": "torso2_collision",
+   "upright_end": false
+  },
+  "5mm/power_cut": {
+   "first_nonfoot_touch_s": 1.145,
+   "head_speed_at_touch": 2.5,
+   "head_speed_max": 4.39,
+   "head_under_0p5_s": 1.19,
+   "head_z_min_m": 0.093,
+   "head_z_start_m": 1.61,
+   "pelvis_z_end": 0.283,
+   "shape": "right_wrist_yaw_collision",
+   "upright_end": false
+  }
+ }
+}
